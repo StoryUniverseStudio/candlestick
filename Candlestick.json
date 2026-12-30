@@ -7,6 +7,12 @@
     {"name": "Candle length", "as": "C", "default": 0.095, "min": 0.02, "max": 0.35, "unit": "m", "about": "All of it, with the part inside the socket"},
     {"name": "Burnt", "as": "B", "default": 0.8, "min": 0, "max": 1, "unit": "share", "about": "0 is a new candle"}
   ],
+  "uses": {
+    "brass": "github:StoryUniverseStudio/brass",
+    "candle": "github:StoryUniverseStudio/candle",
+    "tallow": "github:StoryUniverseStudio/tallow",
+    "turned-part": "github:StoryUniverseStudio/turned-part"
+  },
   "parts": {"Turned part": "turned-part/Turned part", "Candle": "candle/Candle"},
   "materials": {"Aged brass": "brass/Aged brass", "Tallow": "tallow/Tallow", "Wick": "tallow/Tallow"},
   "curves": {"Candlestick": {"from": "turned-part/Turned part"}},

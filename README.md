@@ -96,5 +96,6 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **2.1.0:** the recipe says where each part comes from. It looks and works the same as before
 - **2.0.0:** now built from a recipe, `Candlestick.json`, instead of its own scripts. The ready-made files are no longer stored here, because the recipe can build them. The old files and scripts are in version 1.0.0. It looks and works the same
 - **1.0.0:** first version

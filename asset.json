@@ -1,10 +1,10 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.6.0/asset.schema.json",
   "schema": 1,
   "name": "candlestick",
   "title": "Candlestick",
   "description": "An adjustable brass candlestick for Blender with a tallow candle, in the style of the late 1700s.",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/candlestick",
@@ -19,7 +19,7 @@
       "StoryUniverseStudio/turned-part": "1.0.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.5.1",
+      "StoryUniverseStudio/asset-format": "1.6.1",
       "StoryUniverseStudio/brass": "1.0.2",
       "StoryUniverseStudio/candle": "1.0.0",
       "StoryUniverseStudio/tallow": "1.0.0",
