@@ -1,36 +1,53 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.4.0/asset.schema.json",
   "schema": 1,
   "name": "candlestick",
   "title": "Candlestick",
   "description": "An adjustable brass candlestick for Blender with a tallow candle, in the style of the late 1700s.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/candlestick",
-  "tags": [
-    "1800s",
-    "antique",
-    "brass",
-    "candle",
-    "candlestick",
-    "light",
-    "metal"
-  ],
+  "tags": ["1800s", "antique", "brass", "candle", "candlestick", "light", "metal"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "dependencies": {
     "open": {
       "StoryUniverseStudio/brass": "1.0.2",
-      "StoryUniverseStudio/tallow": "1.0.0"
+      "StoryUniverseStudio/candle": "1.0.0",
+      "StoryUniverseStudio/tallow": "1.0.0",
+      "StoryUniverseStudio/turned-part": "1.0.0"
     },
     "build": {
+      "StoryUniverseStudio/asset-format": "1.5.1",
       "StoryUniverseStudio/brass": "1.0.2",
       "StoryUniverseStudio/candle": "1.0.0",
       "StoryUniverseStudio/tallow": "1.0.0",
       "StoryUniverseStudio/turned-part": "1.0.0"
     }
+  },
+  "recipes": ["Candlestick.json"],
+  "interface": {
+    "offers": [
+      {
+        "name": "Candlestick",
+        "kind": "collection",
+        "file": "Candlestick.blend",
+        "settings": [
+          {"name": "Stick height", "type": "number", "unit": "m", "default": 0.1776, "min": 0.08, "max": 0.4},
+          {
+            "name": "Candle length",
+            "type": "number",
+            "unit": "m",
+            "default": 0.095,
+            "min": 0.02,
+            "max": 0.35,
+            "description": "All of it, with the part inside the socket"
+          },
+          {"name": "Burnt", "type": "number", "unit": "factor", "default": 0.8, "min": 0.0, "max": 1.0, "description": "0 is a new candle"},
+          {"name": "Shown", "type": "integer", "default": 1, "min": 0, "max": 1, "description": "0 hides all of it"}
+        ]
+      }
+    ]
   }
 }
